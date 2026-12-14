@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="testshit"
-run/main_scene="uid://bv2vji8trpi3i"
+run/main_scene="uid://drbtone1x8vbs"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 config/icon="res://icon.svg"
 

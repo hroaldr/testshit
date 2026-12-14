@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://drbtone1x8vbs"]
+
+[ext_resource type="Script" uid="uid://bc4rp5af7xba4" path="res://game/game.gd" id="1_l1rk1"]
+[ext_resource type="Texture2D" uid="uid://e3n43rbvffks" path="res://assets/Tiles/tile_0122.png" id="2_vasa2"]
+[ext_resource type="Texture2D" uid="uid://br2tm8fh5juan" path="res://assets/Tiles/Characters/tile_0000.png" id="3_h7iqs"]
+[ext_resource type="Texture2D" uid="uid://bhdyoyyq2482i" path="res://assets/Tiles/Characters/tile_0023.png" id="4_4fuuu"]
+[ext_resource type="Texture2D" uid="uid://d3hb637ks7678" path="res://assets/Tiles/Characters/tile_0002.png" id="5_dxrkv"]
+
+[node name="Game" type="Node2D" unique_id=424043295]
+script = ExtResource("1_l1rk1")
+world_size = Vector2i(30, 20)
+bg_tile_texture = ExtResource("2_vasa2")
+player_texture = ExtResource("3_h7iqs")
+pickup_texture = ExtResource("4_4fuuu")
+follower_texture = ExtResource("5_dxrkv")
