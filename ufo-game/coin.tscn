@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://tj4b648jfxg1"]
+
+[ext_resource type="Script" uid="uid://ckva70drfgjfn" path="res://ufo-game/coin.gd" id="1_u8xnd"]
+[ext_resource type="Texture2D" uid="uid://b8oelc31e4acw" path="res://platformer_assets/PNG/Items/coinGold.png" id="2_lujxk"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_mifxk"]
+radius = 33.01515
+
+[node name="Coin" type="Area2D" unique_id=361037119]
+script = ExtResource("1_u8xnd")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=608194894]
+texture = ExtResource("2_lujxk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1589870176]
+shape = SubResource("CircleShape2D_mifxk")

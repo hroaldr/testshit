@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://rljqw3d14am4"]
+
+[ext_resource type="Script" uid="uid://b8ei0srcph7gg" path="res://ufo-game/special_obstacle.gd" id="1_pi013"]
+[ext_resource type="Texture2D" uid="uid://wmhx5deffyqg" path="res://platformer_assets/PNG/Tiles/boxCoin.png" id="2_rsnf0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vjcmt"]
+size = Vector2(256, 129)
+
+[node name="SpecialObstacle" type="Area2D" unique_id=1053184181]
+script = ExtResource("1_pi013")
+metadata/_custom_type_script = "uid://bcpmxtll2j6f8"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2002972448]
+texture = ExtResource("2_rsnf0")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=2051920770]
+position = Vector2(128, 0)
+texture = ExtResource("2_rsnf0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=55454448]
+position = Vector2(64, 0.5)
+shape = SubResource("RectangleShape2D_vjcmt")

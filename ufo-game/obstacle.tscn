@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://ddg5ch3x84ycu"]
+
+[ext_resource type="Script" uid="uid://bcpmxtll2j6f8" path="res://ufo-game/obstacle.gd" id="1_s878v"]
+[ext_resource type="Texture2D" uid="uid://xo4agsu7rki5" path="res://platformer_assets/PNG/Tiles/boxCrate_single.png" id="2_7aten"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_udqk0"]
+size = Vector2(259, 129)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gxee1"]
+size = Vector2(129, 127)
+
+[node name="Obstacle" type="Area2D" unique_id=1464549645]
+script = ExtResource("1_s878v")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1324085379]
+texture = ExtResource("2_7aten")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=14673453]
+position = Vector2(131, 129)
+texture = ExtResource("2_7aten")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=600235727]
+position = Vector2(130, 0)
+texture = ExtResource("2_7aten")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1450453749]
+position = Vector2(64.5, -0.5)
+shape = SubResource("RectangleShape2D_udqk0")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=779174482]
+position = Vector2(131.5, 128.5)
+shape = SubResource("RectangleShape2D_gxee1")

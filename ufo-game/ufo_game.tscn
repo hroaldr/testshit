@@ -1,61 +1,24 @@
 [gd_scene format=3 uid="uid://b0sccvv05g6ca"]
 
 [ext_resource type="Script" uid="uid://d17730opfuq6g" path="res://ufo-game/ufo_game.gd" id="1_ui2nm"]
-[ext_resource type="Texture2D" uid="uid://b663183upk86j" path="res://ufo-game/assets/PNG/shipPink_manned.png" id="2_udqk0"]
-[ext_resource type="Texture2D" uid="uid://xo4agsu7rki5" path="res://platformer_assets/PNG/Tiles/boxCrate_single.png" id="3_gxee1"]
-[ext_resource type="Script" uid="uid://bcpmxtll2j6f8" path="res://ufo-game/obstacle.gd" id="3_rtklw"]
-
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_udqk0"]
-radius = 32.0
-height = 126.0
-
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_gxee1"]
-radius = 28.0
-height = 126.0
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_udqk0"]
-size = Vector2(259, 129)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_gxee1"]
-size = Vector2(129, 127)
+[ext_resource type="PackedScene" uid="uid://clhpw6wqy3ve0" path="res://ufo-game/ufo.tscn" id="2_rtklw"]
+[ext_resource type="PackedScene" uid="uid://ddg5ch3x84ycu" path="res://ufo-game/obstacle.tscn" id="3_7ual7"]
+[ext_resource type="PackedScene" uid="uid://rljqw3d14am4" path="res://ufo-game/special_obstacle.tscn" id="4_mifxk"]
+[ext_resource type="PackedScene" uid="uid://tj4b648jfxg1" path="res://ufo-game/coin.tscn" id="5_vjcmt"]
 
 [node name="UfoGame" type="Node2D" unique_id=133770998]
 script = ExtResource("1_ui2nm")
 
-[node name="ufo" type="Area2D" parent="." unique_id=434997376]
+[node name="ufo" parent="." unique_id=1820346576 instance=ExtResource("2_rtklw")]
 unique_name_in_owner = true
-position = Vector2(393, 401)
+position = Vector2(868, 180)
 
-[node name="Sprite2D" type="Sprite2D" parent="ufo" unique_id=543087451]
-texture = ExtResource("2_udqk0")
+[node name="Obstacle" parent="." unique_id=1464549645 instance=ExtResource("3_7ual7")]
+unique_name_in_owner = true
+position = Vector2(291, 388)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="ufo" unique_id=546846964]
-shape = SubResource("CapsuleShape2D_udqk0")
+[node name="SpecialObstacle" parent="." unique_id=1053184181 instance=ExtResource("4_mifxk")]
+position = Vector2(289, 93)
 
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="ufo" unique_id=1695434476]
-position = Vector2(0, 22)
-rotation = 1.5707964
-shape = SubResource("CapsuleShape2D_gxee1")
-
-[node name="Obstacle" type="Area2D" parent="." unique_id=367341479]
-position = Vector2(397, 81)
-script = ExtResource("3_rtklw")
-
-[node name="Sprite2D" type="Sprite2D" parent="Obstacle" unique_id=161499336]
-texture = ExtResource("3_gxee1")
-
-[node name="Sprite2D2" type="Sprite2D" parent="Obstacle" unique_id=1292652376]
-position = Vector2(131, 129)
-texture = ExtResource("3_gxee1")
-
-[node name="Sprite2D3" type="Sprite2D" parent="Obstacle" unique_id=1255063310]
-position = Vector2(130, 0)
-texture = ExtResource("3_gxee1")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Obstacle" unique_id=538504730]
-position = Vector2(64.5, -0.5)
-shape = SubResource("RectangleShape2D_udqk0")
-
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="Obstacle" unique_id=529601927]
-position = Vector2(131.5, 128.5)
-shape = SubResource("RectangleShape2D_gxee1")
+[node name="Coin" parent="." unique_id=361037119 instance=ExtResource("5_vjcmt")]
+position = Vector2(291, 248)
