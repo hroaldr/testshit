@@ -5,9 +5,11 @@
 [ext_resource type="PackedScene" uid="uid://ddg5ch3x84ycu" path="res://ufo-game/obstacle.tscn" id="3_7ual7"]
 [ext_resource type="PackedScene" uid="uid://rljqw3d14am4" path="res://ufo-game/special_obstacle.tscn" id="4_mifxk"]
 [ext_resource type="PackedScene" uid="uid://tj4b648jfxg1" path="res://ufo-game/coin.tscn" id="5_vjcmt"]
+[ext_resource type="Script" uid="uid://iqpibm36ijj2" path="res://ufo-game/score_box.gd" id="6_7ual7"]
 
 [node name="UfoGame" type="Node2D" unique_id=133770998]
 script = ExtResource("1_ui2nm")
+obstacle_scene = ExtResource("3_7ual7")
 
 [node name="ufo" parent="." unique_id=1820346576 instance=ExtResource("2_rtklw")]
 unique_name_in_owner = true
@@ -22,3 +24,22 @@ position = Vector2(289, 93)
 
 [node name="Coin" parent="." unique_id=361037119 instance=ExtResource("5_vjcmt")]
 position = Vector2(291, 248)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=76777814]
+
+[node name="Score" type="Label" parent="CanvasLayer" unique_id=65324760]
+unique_name_in_owner = true
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -67.0
+offset_bottom = 23.0
+grow_horizontal = 0
+text = "Eat cum!"
+script = ExtResource("6_7ual7")
+
+[node name="restart_button" type="Button" parent="CanvasLayer" unique_id=800033555]
+unique_name_in_owner = true
+offset_right = 86.0
+offset_bottom = 33.0
+text = "Restart"
