@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://caph1cyw6we6l"]
+
+[ext_resource type="Script" uid="uid://dd0ykajma0wvj" path="res://bee_invaders/wasp_game.gd" id="1_hfcwd"]
+[ext_resource type="PackedScene" uid="uid://d27gul7vk15j6" path="res://bee_invaders/killer_wasp.tscn" id="2_hfcwd"]
+[ext_resource type="PackedScene" uid="uid://g7iy8blrq8xe" path="res://bee_invaders/projectile.tscn" id="2_luehd"]
+[ext_resource type="PackedScene" uid="uid://b61ogf71prias" path="res://bee_invaders/Player.tscn" id="3_luehd"]
+[ext_resource type="Script" uid="uid://cwlvtxjffvgqg" path="res://bee_invaders/lives_display.gd" id="5_ubhkd"]
+[ext_resource type="Script" uid="uid://digf6chym7632" path="res://bee_invaders/score_display.gd" id="6_mqjdb"]
+
+[node name="WaspGame" type="Node2D" unique_id=1259888741]
+script = ExtResource("1_hfcwd")
+projectile_scene = ExtResource("2_luehd")
+
+[node name="KillerWasp" parent="." unique_id=946963138 instance=ExtResource("2_hfcwd")]
+position = Vector2(597, 55)
+
+[node name="Player" parent="." unique_id=174463816 instance=ExtResource("3_luehd")]
+position = Vector2(600, 540)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1125864287]
+
+[node name="LivesDisplay" type="Label" parent="CanvasLayer" unique_id=862271643]
+unique_name_in_owner = true
+offset_right = 40.0
+offset_bottom = 23.0
+script = ExtResource("5_ubhkd")
+
+[node name="ScoreDisplay" type="Label" parent="CanvasLayer" unique_id=1026511491]
+unique_name_in_owner = true
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -40.0
+offset_bottom = 23.0
+grow_horizontal = 0
+script = ExtResource("6_mqjdb")

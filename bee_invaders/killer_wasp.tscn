@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://d27gul7vk15j6"]
+
+[ext_resource type="Texture2D" uid="uid://dxix2whpctbg2" path="res://platformer_assets/PNG/Enemies/bee.png" id="1_iaqo3"]
+[ext_resource type="Script" uid="uid://t5s3cxj1rdfx" path="res://bee_invaders/killer_wasp.gd" id="1_o4ql7"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4186t"]
+radius = 56.515484
+
+[node name="KillerWasp" type="Area2D" unique_id=946963138]
+script = ExtResource("1_o4ql7")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1923469435]
+texture = ExtResource("1_iaqo3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=532911121]
+shape = SubResource("CircleShape2D_4186t")

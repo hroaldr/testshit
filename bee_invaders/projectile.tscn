@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://g7iy8blrq8xe"]
+
+[ext_resource type="Script" uid="uid://dyqv36c081084" path="res://bee_invaders/projectile.gd" id="1_bqw8o"]
+[ext_resource type="Texture2D" uid="uid://cj6ux64v83845" path="res://platformer_assets/PNG/Particles/fireball.png" id="1_osfcb"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hfcwd"]
+radius = 25.079872
+
+[node name="Projectile" type="Area2D" unique_id=1081396490]
+script = ExtResource("1_bqw8o")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1847207199]
+texture = ExtResource("1_osfcb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1792582454]
+shape = SubResource("CircleShape2D_hfcwd")
