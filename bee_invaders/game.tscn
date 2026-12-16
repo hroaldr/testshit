@@ -9,10 +9,8 @@
 
 [node name="WaspGame" type="Node2D" unique_id=1259888741]
 script = ExtResource("1_hfcwd")
+wasp_scene = ExtResource("2_hfcwd")
 projectile_scene = ExtResource("2_luehd")
-
-[node name="KillerWasp" parent="." unique_id=946963138 instance=ExtResource("2_hfcwd")]
-position = Vector2(597, 55)
 
 [node name="Player" parent="." unique_id=174463816 instance=ExtResource("3_luehd")]
 position = Vector2(600, 540)
